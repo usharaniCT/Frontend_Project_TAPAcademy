@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<title>Course Registration Form</title>
+	</head>
+	<body>
+		<h1>Course Registration Form</h1>
+		<form action="">
+			<fieldset>
+                <legend>Personal Detils</legend>
+				<table>
+					<tr>
+						<td><label for="fname" >First Name</label></td>
+						<td><input type="text" id="fname" placeholder="Ex:Usha Rani" required/></td>
+					</tr>
+					<tr>
+						<td><label for="sname">Sur Name</label></td>
+						<td><input type="text" name="sname" id="sname"  placeholder="EX:C T" /></td>
+					</tr>
+                    <tr>
+                        <td><label for="mobileNum" >Mobile Number</td>
+                        <td><input type="tel" required name="mobileNum" id="mobileNum" placeholder="EX:987-856-8675"></td>
+                    </tr>
+                    <tr>
+                        <td><label for="email" >Email</label></td>
+                        <td><input type="email" required name="email" id="email" placeholder="Example@gmail.com"></td>
+                    </tr>
+                    <tr>
+                        <td><label for="password" >Password</label></td>
+                        <td><input type="password"  required name="password" id="password" placeholder="min 8 characters"></td>
+                    </tr>
+                    <tr>
+                        <td><label for="cpassword" > Confirm Password</label></td>
+                        <td><input type="password" required name="cpassword" id="cpassword" placeholder="min 8 characters"/></td>
+                    </tr>
+                    <tr>
+                        <td><label for="DOB" >DOB</label></td>
+                        <td><input type="date" required name="DOB" id="DOB"/></td>
+                    </tr>
+                    <tr>
+                        <td><label for="age"  min="18" max="100">Age</label></td>
+                        <td><input type="number" required name="age" id="age"></td>
+                    </tr>
+                    <tr>
+                        <td><label for="gender">Gender</label></td>
+                        <td><input type="radio" name="gender" id="gender">FEMALE
+                            <input type="radio" name="gender" id="gender">MALE
+                            <input type="radio" name="gender" id="gender">OTHERS
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><label for="country">Country</label></td>
+                        <td><select name="country" id="country">Country
+                            <option value="country">INDIA</option>
+                            <option value="country">USA</option>
+                            <option value="country">China</option></select>
+                    </tr>
+                    <tr>
+                        <td><label for="uploadPic">Upload Picture</label></td>
+                        <td><input type="file" name="uploadPic" id="uploadPic"></td>
+                    </tr>
+                    <tr> <td><button>Reset</button></td></tr>
+				</table>
+			</fieldset>
+            <fieldset>
+                <legend>Course Details</legend>
+                <label for="course">Select Course</label><br>
+                <select name="course" id="course">Select Course
+                <option value="course">Java Full Stack</option>
+                <option value="course">DSA</option>
+                <option value="course">AI</option>
+                <option value="course">Data Science</option></select><br>
+                <label for="delivery_mode">Delivery Mode</label>
+                <input type="radio" name="delivery_mode" id="delivery_mode">ONLINE
+                <input type="radio" name="delivery_mode" id="delivery_mode">OFFLINE<br>
+                <label for="iname" readonly>Institute Name</label>
+                <input type="text" name="iname" id="iname" value="TAP ACADEMY"><br>
+                <label for="level">Choose your present Coding knowledge level</label><br>
+                <input type="range"/><br>
+                <label for="comments">Additional Comments</label><br>
+                <textarea name="comments" id="comments" cols="60" rows="5"></textarea><br>
+                <input type="submit"></input>
+            </fieldset>
+		</form>
+	</body>
+</html>
